@@ -7,9 +7,20 @@ public class TestMatematicas {
         // Pedimos al usuario que ingrese un numero
         System.out.println("Inserte un numero: ");
         int n = sc.nextInt();
-
         // Imprimimos la comprobacion
-        System.out.println(Matematicas.esPar(n));
+        System.out.println(n + " es divisible entre 2: " + Matematicas.esPar(n));
+
+        // Pedimos al usuario que ingrese un numero
+        System.out.println("Inserte un numero: ");
+        n = sc.nextInt();
+        // Imprimimos la comprobacion
+        System.out.println(n + " es divisible entre 3: " + Matematicas.esDivisiblePorTres(n));
+
+        // Pedimos al usuario que ingrese un numero
+        System.out.println("Inserte un numero: ");
+        n = sc.nextInt();
+        // Imprimimos la comprobacion
+        System.out.println(n + " es divisible entre 5: " + Matematicas.esDivisiblePorCinco(n));
 
     }
 }

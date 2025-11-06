@@ -4,4 +4,13 @@ public class Matematicas {
     public static boolean esPar(int n) {
         return n%2==0;
     }
+
+    // Añadimos el metodo para saber si es divisible entre 3
+    public static boolean esDivisiblePorTres(int n) {
+        return n%3==0;
+    }
+    // Añadimos el metodo para saber si es divisible entre 5
+    public static boolean esDivisiblePorCinco(int n) {
+        return n%5==0;
+    }
 }
