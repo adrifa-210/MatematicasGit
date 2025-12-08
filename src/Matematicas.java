@@ -5,11 +5,12 @@ public class Matematicas {
         return n%2==0;
     }
 
-    // Añadimos el metodo para saber si es divisible entre 3
+    // Añadimos el metodo para saber si es divisible entre 3 (Tambien devuelve True o False)
     public static boolean esDivisiblePorTres(int n) {
         return n%3==0;
     }
-    // Añadimos el metodo para saber si es divisible entre 5
+
+    // Añadimos el metodo para saber si es divisible entre 5 (Devuelve True o False)
     public static boolean esDivisiblePorCinco(int n) {
         return n%5==0;
     }
